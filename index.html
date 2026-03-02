@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>QISCET - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">QISCET</div>
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#academics">Academics</a></li>
+        <li><a href="#placements">Placements</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="/logout" class="logout-btn">Logout</a></li>
+    </ul>
+</nav>
+
+<!-- HERO SECTION -->
+<section id="home" class="home-section">
+    
+    <div class="home-content">
+        <img src="images/qiscet-logo.png" alt="QISCET Logo" class="logo">
+
+        <h1>QIS College of Engineering and Technology</h1>
+
+        <p>
+            QISCET is one of the premier engineering institutions in Andhra Pradesh,
+            offering quality technical education with strong academic excellence,
+            research culture, and outstanding placement opportunities.
+        </p>
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about-section">
+    <div class="about-container">
+        <h2>About QISCET</h2>
+
+        <p>
+            QIS College of Engineering and Technology (QISCET), Ongole,
+            is an AICTE-approved institution affiliated to JNTU Kakinada.
+            The college is committed to delivering quality technical education
+            with excellence in academics, innovation, and research.
+        </p>
+
+        <p>
+            With experienced faculty, modern infrastructure, and
+            industry-oriented programs, QISCET prepares students to
+            excel in professional careers and contribute responsibly
+            to society.
+        </p>
+
+        <div class="about-highlight">
+            <div class="highlight-box">
+                <h3>🎓 Quality Education</h3>
+                <p>Focused on academic excellence and practical learning.</p>
+            </div>
+
+            <div class="highlight-box">
+                <h3>🏢 Industry Exposure</h3>
+                <p>Strong industry collaborations and placement support.</p>
+            </div>
+
+            <div class="highlight-box">
+                <h3>🌟 Holistic Growth</h3>
+                <p>Encouraging leadership, innovation, and creativity.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- VISION & MISSION -->
+<section class="section light">
+    <h2>Vision & Mission</h2>
+    <p><strong>Vision:</strong> To become a center of excellence in technical education and research.</p>
+    <p><strong>Mission:</strong> To nurture competent professionals with strong ethical values and leadership qualities.</p>
+</section>
+
+<!---Academics-->
+<section id="academics" class="section light">
+    <h2>Academics</h2>
+    <div class="academics-container">
+        <div class="acad-card">
+            <h3>Undergraduate Programs</h3>
+            <p>B.Tech in CSE, ECE, EEE, Mechanical, Civil, AI & Data Science.</p>
+        </div>
+
+        <div class="acad-card">
+            <h3>Postgraduate Programs</h3>
+            <p>M.Tech in various specializations and MBA program.</p>
+        </div>
+
+        <div class="acad-card">
+            <h3>Affiliation & Accreditation</h3>
+            <p>Affiliated to JNTU Kakinada and approved by AICTE. Accredited by NAAC.</p>
+        </div>
+
+        <div class="acad-card">
+            <h3>Academic Excellence</h3>
+            <p>Consistent university ranks, research publications, and strong academic results.</p>
+        </div>
+    </div>
+</section>
+
+<!-- PLACEMENTS -->
+<section id="placements" class="section">
+    <h2>Placement Statistics - 2025</h2>
+
+    <table class="placement-table">
+        <thead>
+            <tr>
+                <th>Company</th>
+                <th>Students Placed</th>
+                <th>Highest Package (LPA)</th>
+                <th>Average Package (LPA)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>TCS</td>
+                <td>48</td>
+                <td>7.5</td>
+                <td>3.6</td>
+            </tr>
+            <tr>
+                <td>Infosys</td>
+                <td>35</td>
+                <td>6.8</td>
+                <td>3.4</td>
+            </tr>
+            <tr>
+                <td>Wipro</td>
+                <td>30</td>
+                <td>6.0</td>
+                <td>3.2</td>
+            </tr>
+            <tr>
+                <td>Accenture</td>
+                <td>28</td>
+                <td>8.2</td>
+                <td>4.1</td>
+            </tr>
+            <tr>
+                <td>Capgemini</td>
+                <td>25</td>
+                <td>6.5</td>
+                <td>3.5</td>
+            </tr>
+            <tr>
+                <td>Cognizant</td>
+                <td>22</td>
+                <td>7.0</td>
+                <td>3.7</td>
+            </tr>
+            <tr>
+                <td>HCL</td>
+                <td>20</td>
+                <td>6.2</td>
+                <td>3.3</td>
+            </tr>
+            <tr>
+                <td>Amazon</td>
+                <td>6</td>
+                <td>18.0</td>
+                <td>15.0</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <p class="placement-summary">
+        Total Students Placed in 2025: <strong>214+</strong> <br>
+        Overall Highest Package: <strong>18 LPA</strong> <br>
+        Overall Average Package: <strong>4.2 LPA</strong>
+    </p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section light">
+    <h2>Contact Us</h2>
+
+    <form id="contactForm" class="contact-form" onsubmit="sendMessage(event)">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <input type="text" id="subject" placeholder="Subject" required>
+        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+
+    <p id="contactSuccess" class="success-msg"></p>
+</section>
+<section id="contact" class="section light">
+    <p>📍 Ongole, Andhra Pradesh</p>
+    <p>📞 +91 9876543210</p>
+    <p>📧 info@qiscet.edu.in</p>
+</section>
+
+<footer>
+    © 2026 QISCET | All Rights Reserved
+</footer>
+
+</body>
+</html>
